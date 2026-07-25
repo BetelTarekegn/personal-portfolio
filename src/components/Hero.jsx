@@ -34,9 +34,7 @@ function Hero() {
             transition={{ delay: 0.6, duration: 1 }}
           >
              <p>
-  Software Engineering graduate from <strong>Arba Minch University</strong> passionate about designing innovative and high-performance software solutions.
-
-  Driven to build scalable, user-centric applications through clean code, creativity, and continuous professional growth.
+  Software Engineering graduate from <strong>Arba Minch University</strong> , passionate about building scalable, high-performance web applications and solving real-world problems using modern technologies. Driven to create user-centric software solutions through clean code, innovation, and continuous professional growth.
 </p>
           </motion.p>
 

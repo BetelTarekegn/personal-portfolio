@@ -43,8 +43,8 @@ function Skills() {
         "Git & GitHub",
         "Postman",
         "VS Code",
-        "API Testing",
-        "Version Control"
+        "API Testing"
+      
       ]
     }
   ];

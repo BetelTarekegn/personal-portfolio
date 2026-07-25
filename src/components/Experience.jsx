@@ -105,24 +105,10 @@ function Experience() {
               text-left
               "
             >
-              Amhara Bank PLC
+              Amhara Bank
             </h4>
 
 <br></br>
-
-            <p
-              className="
-              text-gray-400
-              mt-2
-              text-left
-              "
-            >
-              Software Development Internship
-            </p>
-
-
-
-
             <p
               className="
               mt-6
@@ -132,10 +118,7 @@ function Experience() {
               text-left
               "
             >
-              Contributed to real-world software development projects by
-              designing and implementing scalable applications. Gained
-              practical experience in full-stack development, API integration,
-              database management, and software engineering practices.
+              Worked as a Software Development Intern in the Application and Software Development Department, gaining practical experience in designing, developing, and improving software solutions.
             </p>
 
 
